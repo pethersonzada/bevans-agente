@@ -184,3 +184,8 @@ A execução requer conectividade com a API OpenAI e pode gerar custos por uso.
 > Este repositório é um **protótipo de suporte**. As instruções acima distinguem o comportamento presente no código dos ajustes necessários para uma instalação reprodutível e uma publicação segura.
 
 **Atualizado em 23/11/2026:** adicionada a demonstração com Streamlit, corrigida a leitura do FAQ e ajustadas as dependências.
+
+
+## Relação com a distribuição Android
+
+Este repositório não possui workflow Android nem é o publicador do BeVans. A distribuição de APK continua privada na Oracle e segue o [runbook do frontend](https://github.com/pethersonzada/bevans-frontend#publicação-android-padronizada-distribuição-privada). As instruções de demonstração Streamlit não autorizam publicar um APK. Guardar credenciais próprias de desenvolvimento fora do Git e registrar a origem e procedimento de renovação no cofre privado do proprietário.
